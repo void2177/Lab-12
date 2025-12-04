@@ -45,6 +45,7 @@ class Planet:
     def move_to(self, new_x: float, new_y: float):
         self.__x = new_x
         self.__y = new_y
+        self.__t.goto(self.__x, self.__y)
 
     def __str__(self) -> str:
         return (f"Planet(name={self.__name}, mass={self.__mass}, x={self.__x}, y={self.__y})")

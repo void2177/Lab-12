@@ -14,7 +14,7 @@ class Sun:
         self.__t.shape("circle")
         self.__t.goto(self.__x, self.__y)
 
-    def get_mass(self): -> float:
+    def get_mass(self) -> float:
         return self.__mass
 
     def get_x_pos(self) -> float:
